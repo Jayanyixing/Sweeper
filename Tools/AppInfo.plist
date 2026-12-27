@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleDevelopmentRegion</key><string>zh-Hans</string>
+    <key>CFBundleDisplayName</key><string>扫地机器人</string>
+    <key>CFBundleName</key><string>扫地机器人</string>
+    <key>CFBundleExecutable</key><string>Sweeper</string>
+    <key>CFBundleIdentifier</key><string>local.yixing.Sweeper</string>
+    <key>CFBundleIconFile</key><string>Robot.icns</string>
+    <key>CFBundlePackageType</key><string>APPL</string>
+    <key>CFBundleShortVersionString</key><string>2.3.4</string>
+    <key>CFBundleVersion</key><string>25</string>
+    <key>LSMinimumSystemVersion</key><string>26.0</string>
+    <key>NSHighResolutionCapable</key><true/>
+    <key>NSPrincipalClass</key><string>NSApplication</string>
+    <key>NSDocumentsFolderUsageDescription</key><string>在你选择的工作区内统计文件大小、比较重复内容并恢复你确认隔离的文件。</string>
+    <key>NSDesktopFolderUsageDescription</key><string>检查你选择的桌面工作区，并处理你逐项确认的文件。</string>
+    <key>NSDownloadsFolderUsageDescription</key><string>检查你选择的下载目录及其中的重复文件。</string>
+</dict>
+</plist>

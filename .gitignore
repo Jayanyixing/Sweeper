@@ -1,0 +1,25 @@
+# macOS and Xcode
+.DS_Store
+*.app/
+*.dSYM/
+*.xcuserstate
+xcuserdata/
+DerivedData/
+.build/
+.swiftpm/
+build/
+
+# Local configuration, caches and recovery data
+.env
+.env.*
+.venv/
+__pycache__/
+*.py[cod]
+*.sqlite*
+*.db
+*.log
+.扫地机器人*回收站/
+*.p12
+*.pem
+*.key
+*.mobileprovision
